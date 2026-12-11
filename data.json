@@ -7,7 +7,7 @@
       "Code": "EX02202",
       "SalaryBase": 8700000,
       "OvertimeBase": 7200000,
-      "AnnualLeaveBalance": 2.5,
+      "AnnualLeaveBalance": 1.5,
       "LastLeaveAccrualDate": "2026-11-16T00:00:00"
     }
   ],
@@ -1161,6 +1161,16 @@
       "OvertimeHours": 0,
       "PaidDayUnits": 1,
       "Note": "Ngh\u1EC9 l\u1EC5 - kh\u00F4ng tr\u1EEB ph\u00E9p"
+    },
+    {
+      "Id": "912d2636-eeb7-44fe-ac59-0e5d52bd0cf8",
+      "EmployeeId": "1b6e1b44-f795-489a-b36a-aaca5d9397d3",
+      "Date": "2027-01-02T00:00:00",
+      "Type": 1,
+      "Shift": 0,
+      "OvertimeHours": 0,
+      "PaidDayUnits": 1,
+      "Note": "Ngh\u1EC9 ph\u00E9p 1 ng\u00E0y"
     }
   ],
   "LeaveAccruals": [
