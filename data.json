@@ -1431,6 +1431,16 @@
       "OvertimeHours": 3,
       "PaidDayUnits": 1,
       "Note": ""
+    },
+    {
+      "Id": "11393b83-48ec-4b4f-b75b-d6afd16ee629",
+      "EmployeeId": "1b6e1b44-f795-489a-b36a-aaca5d9397d3",
+      "Date": "2027-01-31T00:00:00",
+      "Type": 0,
+      "Shift": 0,
+      "OvertimeHours": 11,
+      "PaidDayUnits": 1,
+      "Note": ""
     }
   ],
   "LeaveAccruals": [
