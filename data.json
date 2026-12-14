@@ -1288,6 +1288,16 @@
       "Date": "2027-01-15T00:00:00",
       "Type": 0,
       "Shift": 1,
+      "OvertimeHours": 3,
+      "PaidDayUnits": 1,
+      "Note": ""
+    },
+    {
+      "Id": "52f201dc-e42c-4f32-b288-e251fa51008d",
+      "EmployeeId": "1b6e1b44-f795-489a-b36a-aaca5d9397d3",
+      "Date": "2027-01-16T00:00:00",
+      "Type": 0,
+      "Shift": 1,
       "OvertimeHours": 0,
       "PaidDayUnits": 1,
       "Note": ""
