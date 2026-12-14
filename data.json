@@ -1388,7 +1388,7 @@
       "Date": "2027-01-26T00:00:00",
       "Type": 0,
       "Shift": 0,
-      "OvertimeHours": 0,
+      "OvertimeHours": 3,
       "PaidDayUnits": 1,
       "Note": ""
     }
